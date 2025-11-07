@@ -1,0 +1,744 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Lobster&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        font-family: Noto sans, sans-serif;
+        background: linear-gradient(180deg, #040918 0%, #091540 100%);
+        color: #fff;
+        transition: background 0.3s, color 0.3s;
+        box-sizing: border-box;
+    }
+    .head {
+    }
+    .dark-mode {
+        background: linear-gradient(180deg, #EBF2FC 0%, #EEF8F9 100%);
+        color: #1f2535;
+    }
+    .text-col{
+        color: #1f2535;
+    }
+    .text-light {
+        color: #fff;
+    }
+    .text-dark {
+        color: hsl(226, 11%, 37%);
+    }
+    .theme-btn {
+        border: none;
+        background: #30354c;
+        color: #fff;
+        cursor: pointer;
+        padding: 1rem;
+        border-radius: 10px;
+    }
+    .dark-mode .theme-btn {
+        background: #fff;
+        color: #30354c;
+    }
+    .dark-mode .theme-btn:hover {
+        background: #E64E2E;
+    }
+    .sec-font {
+        font-family: Lobster, cursive;
+    }
+    html{
+         /* font-size: 62.5%;  */
+    /* means 1rem equivalent to 16px */
+    }
+    .cat::placeholder {
+        color: #B9B7B7;
+      }
+    .cat{
+        border: 2px solid #e64e2e;
+    }  
+    .cat:focus {
+        outline:none;
+    }
+    .font-40 {
+        font-size: 40px;
+    }
+    .font-72 {
+        font-size: 72px;
+    }
+    .font-weight-400 {
+        font-weight: 400;
+    }
+    .font-800 {
+        font-weight: 800;
+    }
+    .bgcol-1 {
+        background-color: #fff;
+    }
+    .bgcol-2{
+        background-color: hsl(217, 61%, 90%);
+    }
+    .bgcol-3 {
+        background-color:hsl(0, 0%, 93%);
+    }
+    .bgcol-4 {
+        background-color: hsl(226, 11%, 37%);
+    }
+    .bgcol-5 {
+        background-color: hsl(0, 0%, 78%);
+    }
+    .bgcol-6 {
+        background-color: hsl(0, 0%, 93%);
+    }
+    .bgcol-7 {
+        background-color: #1f2535;
+    }
+    .bgcol-8 {
+        background-color: #1f2535;
+    }
+    .bgcol-9 {
+        background-color: #30354c;
+    }
+    .bg-red1 {
+        background-color: hsl(3, 86%, 64%);
+    }
+    .bg-red2 {
+        background-color: hsl(3, 71%, 56%);
+    }
+    .bg-red3 {
+        background-color: hsl(3, 77%, 44%);
+    }
+    .box {
+        font-size: large;
+        border: none;
+        box-shadow: 0 0 0 0.5px white;
+    }
+    .box p {
+        font-weight: 500;
+    }
+    .cursor {
+        cursor: pointer;
+    }
+     .font-10{
+        font-size: 10px;
+    }
+    .font-regular {
+        font-weight: 400;
+    }
+    .my-3{
+        margin: 3rem 0;
+    }
+    .my-1{
+        margin: 1rem 0;
+    }
+    .my-7{
+        margin: 7rem 0;
+    }
+    .my-5{
+        margin: 5rem 0;
+    }
+    .my-2 {
+        margin: 2rem 0;
+    }
+    .p-1 {
+        padding: 1rem;
+    }
+    .p-2 {
+        padding: 2rem;
+    }
+    .p-3 {
+        padding: 3rem;
+    }
+    .p-5{
+        padding: 5rem;
+    }
+    .p-8{
+        padding: 8rem;
+    }
+    .py-1{
+        padding: 1rem 0;
+    }
+    .py-2{
+        padding: 2rem 0;
+    }
+    .py-5{
+        padding: 5rem 0;
+    }
+    .py-3{
+        padding: 3rem 0;
+    }
+    .px-1 {
+        padding: 0 1rem;
+    }
+    .px-5{
+        padding: 0 5rem;
+    }
+    .px-8{
+        padding: 0 8rem;
+    }
+    .px-10{
+        padding: 0 10rem;
+    }
+    .px-11 {
+        padding: 0 11rem;
+    }
+    .px-15 {
+        padding: 0 15rem;
+    }
+    .px-20 {
+        padding: 0 20rem;
+    }
+    .px-3{
+        padding: 0 3rem;
+    }
+    .px-4{
+        padding: 0 4rem;
+    }
+    .px-2{
+        padding: 0 2rem;
+    }
+    .px-6{
+        padding: 0 6rem;
+    }
+    .pb-1 {
+        padding-bottom: 1rem;
+    }
+    .pb-2{
+        padding-bottom: 2rem;
+    }
+    .pt-1 {
+        padding-top: 1rem;
+    }
+    .pt-2 {
+        padding-top: 2rem;
+    }
+    .pt-8{
+        padding-top: 8rem;
+    }
+    .pt-10{
+        padding-top: 10rem;
+    }
+    .pb-10{
+        padding-bottom: 10rem;
+    }
+    .pt-5{
+        padding-top: 5rem;
+    }
+    .pb-5{
+        padding-bottom: 5rem;
+    }
+    .pt-3{
+        padding-top: 3rem;
+    }
+    .pb-3{
+        padding-bottom: 3rem;
+    }
+    .pb-2{
+        padding-bottom: 2rem;
+    }
+    .pt-2{
+        padding-top: 2rem;
+    }
+    .pt-12 {
+        padding-top: 12rem;
+    }
+    .pt-15 {
+        padding-top: 15rem;
+    }
+    .pt-20 {
+        padding-top: 20rem;
+    }
+    .pt-25 {
+        padding-top: 25rem;
+    }
+    .mb-1 {
+        margin-bottom: 1px;
+    }
+    .mx-5{
+        margin: 0 5rem;
+    }
+    .mx-3{
+        margin: 0 3rem;
+    }
+    .pl-5 {
+        padding-left: 5rem;
+    }
+    .pl-6 {
+        padding-left: 6rem;
+    }
+    .pl-8 {
+        padding-left: 8rem;
+    }
+    .pr-1{
+        padding-right: 1rem;
+    }
+    .pr-2{
+        padding-right: 2rem;
+    }
+    .pr-3 {
+        padding-right: 3rem;
+    }
+    .pr-5 {
+        padding-right: 5rem;
+    }
+    .pr-8 {
+        padding-right: 8rem;
+    }
+    .pr-10 {
+        padding-right: 10rem;
+    }
+    .p-inline-1 {
+        padding-inline: 1rem;
+    }
+    .border-1{
+        border: 1px solid whitesmoke;
+    }
+    .border-2{
+        border: 2px solid white;
+    }
+    .bb-1 {
+        border: 1px solid brown;    
+    }
+    .bnone {
+        border: none;
+    }
+  
+    .col-red{
+        color: red;
+    }
+    .col-white {
+        color: white;
+    }
+    .col-primary {
+        color: #E64E2E;
+    }
+    .bgcol-primary{
+        background-color: #E64E2E;
+    }
+    .trans-col {
+        color: #DBDBDB;
+    }
+    .mw-1200 {
+        max-width: 1200px;
+    }
+    .flex{
+        display:flex;
+    }
+     .centered{
+        justify-content: center;
+        align-items: center;
+    }
+    .text-center{
+        text-align: center;
+    }
+    .inline-block{
+        display: inline-block;
+    }
+    .gap {
+        gap: 40px;
+    }
+    .gap-1 {
+        gap: 1rem;
+    }
+    .gap-8 {
+        gap: 8rem;
+    }
+    .gap-5 {
+        gap: 5rem;
+    }
+    .gap-3 {
+        gap: 3rem;
+    }
+    .gap-2 {
+        gap: 2rem;
+    }
+    .gap-10 {
+        gap: 10rem;
+    }
+    .gap-6 {
+        gap: 6rem;
+    }
+    .width-10 {
+        width: 10%;
+    }
+    .width-20 {
+        width: 20%;
+    }
+    .width-30 {
+        width: 30%;
+    }
+    .width-40 {
+        width: 40%;
+    }
+    .width-60 {
+        width: 60%;
+    }
+    .width-70 {
+        width: 70%;
+    }
+    .width-47 {
+        width: 47%;
+    }
+    .width-50 {
+        width: 50%;
+    }
+    .width {
+        width: 100%;
+    }
+    .width-48 {
+        width: 48%;
+    }
+    .width-49 {
+        width: 49%;
+    }
+    .width-50 {
+        width: 50%;
+    }
+    .width-80 {
+        width: 80%;
+    }
+    .height-20 {
+        height: 20%;
+    }
+    .height-50 {
+        height: 50%;
+    }
+   .height-3 {
+        height: 3rem;
+   }
+   .height {
+    height: 100%;
+   }
+    /* display: block; */
+    .display-block{
+        display: block;
+    }
+    .br-4{
+        border-radius: 4px;
+    }
+    .flex{
+        display:flex;
+    }
+    .spaced {
+        justify-content: space-between;
+    }
+    .f-start {
+        justify-content: flex-start;
+    }
+    .wrap {
+        flex-wrap: wrap;
+    }
+    .text {
+        text-align: center;
+    }
+    /* text align * 2 take */
+    .justy {
+        align-items: center;
+    }
+    .grid {
+        display: grid;
+    }
+    
+    .hgText{
+        font-weight: bold;
+    }
+    .hgSemiBold{
+        font-weight: 600;
+    }
+    .text-none{
+        text-decoration: none;
+    }
+    .family {
+        font-family: 'Courier New', Courier, monospace;
+    }
+    .bg {
+        background: transparent;
+    }
+    .mouse {
+        cursor: pointer;
+    }
+
+     a{
+        text-decoration: none;
+        color: inherit;
+    }
+     .display-block{
+        display: block;
+    }
+    .flex-col {
+        flex-direction: column;
+    }
+    .primary-col-1{
+        background-color: #e64e2e;
+    }
+    .tertiary-col-1{
+        color: #198847;
+    }
+    .primary-col-2 {
+        background-color: #ffcbc0;
+    }
+    
+    .bg-img-1 {
+        background-image: url(/static/8989fe8175431af5ef501aeb50ad87c1ca359a9d.webp);
+        padding: 5rem;
+        background-size: cover;
+        background-position: center;
+        margin: 20px;
+        color: white;
+        height: 45rem;
+        margin: 40px 60px;
+        display: flex;
+        flex-direction: column;
+        
+        
+    }
+    .img-container{
+        height: 30rem;
+    }
+    .img-container img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    .h-1 {
+        font-weight: lighter;
+    }
+    .space-btw {
+        justify-content: space-between;
+    }
+    .w-fit{
+        width: fit-content;
+    }
+    .grow-3{
+        flex-grow: 3;
+    }
+    .item {
+        flex: 1 1 calc(33.333% - 1rem)  /* ensures exactly 3 items per row, accounting for the gap. */
+      }
+    .mt-2{
+        margin-top: 2rem;
+    }
+    ul {
+        list-style-type: none; /* Removes the default bullet points */
+      }
+      .w-10 {
+        width: 10%;
+    }
+    .w-20 {
+        width: 20%;
+    }
+    .w-25{
+        width: 25%;
+    }
+    .w-26{
+        width: 26%;
+    }
+    .w-27 {
+        width: 27;
+    }
+    .w-30{
+        width: 30%;
+    }
+    .w-35{
+        width: 35%;
+    }
+    .w-40{
+        width: 40%;
+    }
+    .w-60{
+        width: 50%;
+    }
+    .w-80{
+        width: 80%;
+    }
+    .w-50{
+        width: 50%;
+    }
+    .w-70{
+        width: 70%;
+    }
+    .font-16
+    .f-600 {
+        font-weight: 600;
+    }
+    .f-700{
+        font-weight: 700;
+    }
+    .font-32 {
+        font-size: 32px;
+    }
+    .font-36 {
+        font-size: 36fypx;
+    }
+    .font-64 {
+        font-size: 64px;
+    }
+    .font-48 {
+        font-size: 48px;
+    }
+    .font-24 {
+        font-size: 24px;
+    }
+    .font-56 {
+        font-size: 56px;
+    }
+    .font-22 {
+        font-size: 22px;
+    }
+    .font-weight-600 {
+        font-weight: 600;
+    }
+    .mt-3 {
+        margin-top: 3rem;
+    }
+    .mt-5 {
+        margin-top: 5rem;
+    }
+    .mt-7 {
+        margin-top: 7rem;
+    }
+    .brad-10 {
+        border-radius: 10px;
+    } 
+    .brad-20 {
+        border-radius: 20px;
+    }
+    .brad-30 {
+        border-radius: 30px; 
+    }
+    .brad-40 {
+        border-radius: 40px;
+    }
+    .brad-50 {
+        border-radius: 50%;
+    }
+    p {
+        line-height: 150%;
+        font-weight: 200;
+        font-size: 16px;
+    }
+    .link {
+        display: flex;
+        gap: 10px;
+    }
+    .link button:focus {
+        outline: none;             /* remove default outline */
+        background: #e64e2e;         /* change background */
+        color: #1f2535;               /* change text color */
+      }
+      .dark-mode .link button:hover {
+        background: #e64e2e; 
+      }
+    button, .btn, .theme-btn {
+        outline: none;
+        border: 2px solid transparent;   /* reserve space for focus */
+        box-sizing: border-box;           /* include border in width/height */
+        font-size: 16px;
+        font-weight: 300;
+        background-color: rgba(0, 0, 0, 0.25);
+        transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+    }
+    
+    /* Hover effect */
+    button:hover, .btn:hover, .theme-btn:hover {
+        background-color: #e64e2e !important;
+        color: #1f2535;
+    }
+    
+    /* Focus effect */
+    button:focus, .btn:focus, .theme-btn:focus {
+        border-color: #E64E2E;           /* only color changes, no stretching */
+        outline: none;
+        background-color: #e64e2e;       /* optional */
+        color: #1f2535;                  /* optional */
+    }
+    
+    /* Dark mode overrides */
+    .dark-mode button, 
+    .dark-mode .btn,
+    .dark-mode .theme-btn {
+        color: #1f2535;
+        border-color: #1f2535;
+        background-color: rgba(255, 255, 255, 0.25);
+    }
+    
+    .dark-mode button:focus,
+    .dark-mode .btn:focus,
+    .dark-mode .theme-btn:focus {
+        border-color: #E64E2E;
+        background-color: #e64e2e;
+        color: #1f2535;
+    }
+    .dark-mode .btn:focus {
+        background: #E64E2E;
+    }
+    .last:hover {
+        cursor: pointer;
+        color: #ffcbc0;
+    }
+   
+      .toggle {
+        cursor: pointer;
+        display: inline-block;
+      }
+      .toggle-switch {
+        display: inline-block;
+        background: #fff;
+        border-radius: 16px;
+        width: 35px;
+        height: 20px;
+        position: relative;
+        vertical-align: middle;
+        transition: background 0.25s ease;
+        &::before,
+        &::after {
+          content: "";
+        }
+        &::after{
+            display: block;
+            background: linear-gradient(to bottom, #fff 0%, #eee 100%);
+            border-radius: 50%;
+            box-shadow: 0 0 0 1px
+            rgba(0, 0, 0, 0.25);
+            width: 20px;
+            height: 18px;
+            position: absolute;
+            top: 0.5px;
+            left: 1px;
+            transition: left 0.25s;
+        }
+        .toggle:hover &::after {
+            background: linear-gradient(to bottom, #fff 0%, fff 100%);
+            box-shadow: 0 0 0 1px
+            rgba(0, 0, 0, 0.5);
+        }
+        .toggle-checkbox:checked + & {
+            background: #e64e2e;
+            &::after {
+                left: 16px;
+            }
+        }
+      }
+      .toggle-checkbox {
+        position: absolute;
+        visibility: hidden;
+      }
+      .toggle-label{
+        margin-left: 5px;
+        position: relative;
+        top: 2px;
+      }
+
+      @media screen and (max-width: 1024px) {
+        body{
+            display: flex;
+            flex-direction: column;
+            width: fit-content;
+            display: block;
+        }
+        .xlist {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+        }
+      }
+   

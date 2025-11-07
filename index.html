@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <title>Frontend Mentor | Browser extensions manager UI</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <!-- <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style> -->
+  </head>
+  <body>
+    <section class="px-11 ">
+      <div
+        style="height: 4rem"
+        class="px-1 mt-5 bgcol-7 col-white flex spaced justy brad-10 head"
+      >
+        <div>
+          <img src="/assets/images/logo.svg" alt="" />
+        </div>
+        <div class="flex centered">
+            <button id="themeToggle" class="theme-btn">
+                <i id="themeIcon" class="fa fa-sun"></i>
+            </button>  
+        </div>
+      </div>
+
+      <div class="flex spaced mt-5 xlist">
+        <h1>Extensions List</h1>
+        <div class="link">
+          <button class="px-2 pt-1 pb-1 brad-30 bgcol-4 col-white cursor">All</button>
+          <button class="px-2 pt-1 pb-1 brad-30 bgcol-4 col-white cursor">Active</button>
+          <button class="px-2 pt-1 pb-1 brad-30 bgcol-4 col-white cursor">Inactive</button>
+        </div>
+      </div>
+
+        <div class="flex gap-1 wrap my-2">
+          <div class="brad-20 p-1 item bgcol-8 box">
+            <div class="flex">
+              <img src="/assets/images/logo-devlens.svg" alt="" />
+              <div class="flex flex-col px-1">
+                <h1>DevLens</h1>
+                <p>
+                  Quickly inspect page layouts and visualize element boundaries.
+                </p>
+              </div>
+            </div>
+
+            <div class="flex spaced pt-5">
+              <button class="box p-1 col-white bgcol-8 brad-20 cursor btn">
+                Remove
+              </button>
+              <label class="toggle pt-1" >
+                <input type="checkbox" class="toggle-checkbox" />
+                <div class="toggle-switch"></div>
+                <span class="toggle-label"></span>
+              </label>
+            </div>
+          </div>
+          <div class="brad-20 p-1 item bgcol-8 box">
+            <div class="flex">
+              <img src="/assets/images/logo-style-spy.svg" alt="" />
+
+              <div class="flex flex-col px-1">
+                <h1>StyleSpy</h1>
+                <p class="">
+                  Instantly analyze and copy CSS from any webpage element.
+                </p>
+              </div>
+            </div>
+            <div class="flex spaced pt-5">
+              <button class="box p-1 col-white bgcol-8 brad-20 cursor btn">
+                Remove
+              </button>
+              <label class="toggle pt-1">
+                <input type="checkbox" class="toggle-checkbox"/>
+                <div class="toggle-switch"></div>
+                <span class="toggle-label"></span>
+              </label>
+            </div>
+          </div>
+          <div class="brad-20 p-1 item bgcol-8 box">
+            <div class="flex">
+              <img src="/assets/images/logo-speed-boost.svg" alt="" />
+              <div class="flex flex-col px-1">
+                <h1>SpeedBoost</h1>
+                <p class="">
+                  Optimizes browser resource usage to accelerate page loading.
+                </p>
+              </div>
+            </div>
+            <div class="flex spaced pt-5">
+              <button class="box p-1 col-white bgcol-8 brad-20 cursor btn">
+                Remove
+              </button>
+              <label class="toggle pt-1">
+                <input type="checkbox" class="toggle-checkbox"/>
+                <div class="toggle-switch"></div>
+                <span class="toggle-label"></span>
+              </label>
+            </div>
+          </div>
+          <div class="brad-20 p-1 item bgcol-8 box">
+            <div class="flex">
+              <img src="/assets/images/logo-json-wizard.svg" alt="" />
+              <div class="flex flex-col px-1">
+                <h1>JsonWizard</h1>
+                <p class="">
+                  Formats, validates, and prettifies JSON responses in-browser.
+                </p>
+              </div>
+            </div>
+            <div class="flex spaced pt-5">
+              <button class="box p-1 col-white bgcol-8 brad-20 cursor btn">
+                Remove
+              </button>
+              <label class="toggle pt-1">
+                <input type="checkbox" class="toggle-checkbox"/>
+                <div class="toggle-switch"></div>
+                <span class="toggle-label"></span>
+              </label>
+            </div>
+          </div>
+          <div class="brad-20 p-1 item bgcol-8 box">
+            <div class="flex">
+              <img src="/assets/images/logo-tab-master-pro.svg" alt="" />
+              <div class="flex flex-col px-1">
+                <h1>TabMaster Pro</h1>
+                <p class="">
+                  Organizes browser tabs into groups and sessions.
+                </p>
+              </div>
+            </div>
+            <div class="flex spaced pt-5">
+              <button class="box p-1 col-white bgcol-8 brad-20 cursor btn">
+                Remove
+              </button>
+              <label class="toggle pt-1">
+                <input type="checkbox" class="toggle-checkbox"/>
+                <div class="toggle-switch"></div>
+                <span class="toggle-label"></span>
+              </label>
+            </div>
+          </div>
+          <div class="brad-20 p-1 item bgcol-8 box">
+            <div class="flex">
+              <img src="/assets/images/logo-viewport-buddy.svg" alt="" />
+              <div class="flex flex-col px-1">
+                <h1>ViewPortBuddy</h1>
+                <p class="">
+                  Simulates various screen resolutions directly within the browser.
+                </p>
+              </div>
+            </div>
+            <div class="flex spaced pt-5">
+              <button class="box p-1 col-white bgcol-8 brad-20 cursor btn">
+                Remove
+              </button>
+              <label class="toggle pt-1">
+                <input type="checkbox" class="toggle-checkbox"/>
+                <div class="toggle-switch"></div>
+                <span class="toggle-label"></span>
+              </label>
+            </div>
+          </div>
+          <div class="brad-20 p-1 item bgcol-8 box">
+            <div class="flex">
+              <img src="/assets/images/logo-markup-notes.svg" alt="" />
+              <div class="flex flex-col px-1">
+                <h1>Markup Note</h1>
+                <p class="">
+                  Enables annotation and notes directly onto webpages for collaborative debugging.
+                </p>
+              </div>
+            </div>
+            <div class="flex spaced pt-5">
+              <button class="box p-1 col-white bgcol-8 brad-20 cursor btn">
+                Remove
+              </button>
+              <label class="toggle pt-1">
+                <input type="checkbox" class="toggle-checkbox"/>
+                <div class="toggle-switch"></div>
+                <span class="toggle-label"></span>
+              </label>
+            </div>
+          </div>
+          <div class="brad-20 p-1 item bgcol-8 box">
+            <div class="flex">
+              <img src="/assets/images/logo-markup-notes.svg" alt="" />
+              <div class="flex flex-col px-1">
+                <h1>GridGuides</h1>
+                <p class="">
+                  Enables annotation and notes directly onto webpages for collaborative debugging.
+                </p>
+              </div>
+            </div>
+            <div class="flex spaced pt-5">
+              <button class="box p-1 col-white bgcol-8 brad-20 cursor btn">
+                Remove
+              </button>
+              <label class="toggle pt-1">
+                <input type="checkbox" class="toggle-checkbox"/>
+                <div class="toggle-switch"></div>
+                <span class="toggle-label"></span>
+              </label>
+            </div>
+          </div>
+          <div class="brad-20 p-1 item bgcol-8 box">
+            <div class="flex">
+              <img src="/assets/images/logo-markup-notes.svg" alt="" />
+              <div class="flex flex-col px-1">
+                <h1>Palette </h1>
+                <p class="">
+                  Enables annotation and notes directly onto webpages for collaborative debugging.
+                </p>
+              </div>
+            </div>
+            <div class="flex spaced pt-5">
+              <button class="box p-1 col-white bgcol-8 brad-20 cursor btn">
+                Remove
+              </button>
+              <label class="toggle pt-1">
+                <input type="checkbox" class="toggle-checkbox"/>
+                <div class="toggle-switch"></div>
+                <span class="toggle-label"></span>
+              </label>
+            </div>
+          </div>
+          <div class="brad-20 p-1 item bgcol-8 box">
+            <div class="flex">
+              <img src="/assets/images/logo-link-checker.svg" alt="" />
+              <div class="flex flex-col px-1">
+                <h1>LinkChecker</h1>
+                <p class="">
+                  Scans and highlights broken links on any page.
+                </p>
+              </div>
+            </div>
+            <div class="flex spaced pt-5">
+              <button class="box p-1 col-white bgcol-8 brad-20 cursor btn">
+                Remove
+              </button>
+              <label class="toggle pt-1">
+                <input type="checkbox" class="toggle-checkbox"/>
+                <div class="toggle-switch"></div>
+                <span class="toggle-label"></span>
+              </label>
+            </div>
+          </div>
+          <div class="brad-20 p-1 item bgcol-8 box">
+            <div class="flex">
+              <img src="/assets/images/logo-dom-snapshot.svg" alt="" />
+              <div class="flex flex-col px-1">
+                <h1>Dom Snapshot</h1>
+                <p class="">
+                  Capture and export DOM structures quickly.
+                </p>
+              </div>
+            </div>
+            <div class="flex spaced pt-5">
+              <button class="box p-1 col-white bgcol-8 brad-20 cursor btn">
+                Remove
+              </button>
+              <label class="toggle pt-1">
+                <input type="checkbox" class="toggle-checkbox"/>
+                <div class="toggle-switch"></div>
+                <span class="toggle-label"></span>
+              </label>
+            </div>
+          </div>
+          <div class="brad-20 p-1 item bgcol-8 box">
+            <div class="flex">
+              <img src="/assets/images/logo-console-plus.svg" alt="" />
+              <div class="flex flex-col px-1">
+                <h1>ConsolePlus</h1>
+                <p class="">
+                  Enhanced developer console with advanced filtering and logging.
+                </p>
+              </div>
+            </div>
+            <div class="flex spaced pt-5">
+              <button class="box p-1 col-white bgcol-8 brad-20 cursor btn">
+                Remove
+              </button>
+              <label class="toggle">
+                <input type="checkbox" class="toggle-checkbox"/>
+                <div class="toggle-switch"></div>
+                <span class="toggle-label"></span>
+              </label>
+            </div>
+          </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>
